@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+}
+.container{
+    margin: 0 auto;
+    width: 600px;;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    border: 10px solid rgb(244, 143, 160);
+    background: #e769b7;
+}
+header{
+background: aqua;
+width: 580px;
+height: 80px;
+}
+.aside{
+    width: 200px;
+    height: 200px;
+    background: aqua;
+}
+main{
+    display: flex;
+}
+.article{
+    padding-left: 50px;
+    padding-top: 80px;
+    width: 400px;
+    height: 200px;
+    background: red;
+    gap: 10px;
+    display: flex;
+    width: solid 1px black;
+}
+.image{
+    width: 100px;
+    height: 100px;
+    background: aqua;
+}
+footer{
+   background: aqua;
+width:580px;
+height: 80px; 
+}
